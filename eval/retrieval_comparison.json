@@ -1,0 +1,759 @@
+{
+  "summary": [
+    {
+      "strategy": "dense",
+      "accuracy_pct": 100.0,
+      "recall_at_k_pct": 100.0,
+      "abstention_acc_pct": 100.0,
+      "mean_retrieval_ms": 489.22,
+      "p95_retrieval_ms": 627.6,
+      "mean_tokens_sent": 559.4
+    },
+    {
+      "strategy": "bm25",
+      "accuracy_pct": 93.8,
+      "recall_at_k_pct": 100.0,
+      "abstention_acc_pct": 100.0,
+      "mean_retrieval_ms": 0.33,
+      "p95_retrieval_ms": 0.5,
+      "mean_tokens_sent": 598.3
+    },
+    {
+      "strategy": "hybrid",
+      "accuracy_pct": 75.0,
+      "recall_at_k_pct": 100.0,
+      "abstention_acc_pct": 100.0,
+      "mean_retrieval_ms": 453.96,
+      "p95_retrieval_ms": 576.26,
+      "mean_tokens_sent": 436.9
+    }
+  ],
+  "details": {
+    "dense": [
+      {
+        "id": "Q01",
+        "correct": true,
+        "predicted": "PulseEngine",
+        "expected": "PulseEngine",
+        "retrieved_ids": [
+          "DOC1-P01",
+          "DOC3-P01",
+          "DOC1-P04"
+        ],
+        "retrieval_ms": 707.47,
+        "tokens_sent": 640,
+        "best_score": 0.8115,
+        "abstained_low_score": false
+      },
+      {
+        "id": "Q02",
+        "correct": true,
+        "predicted": "45 milliseconds",
+        "expected": "45",
+        "retrieved_ids": [
+          "DOC1-P01",
+          "DOC2-P05",
+          "DOC4-P02"
+        ],
+        "retrieval_ms": 425.35,
+        "tokens_sent": 627,
+        "best_score": 0.6853,
+        "abstained_low_score": false
+      },
+      {
+        "id": "Q03",
+        "correct": true,
+        "predicted": "Enterprise",
+        "expected": "Enterprise",
+        "retrieved_ids": [
+          "DOC1-P02",
+          "DOC2-P02",
+          "DOC2-P03"
+        ],
+        "retrieval_ms": 448.25,
+        "tokens_sent": 652,
+        "best_score": 0.777,
+        "abstained_low_score": false
+      },
+      {
+        "id": "Q04",
+        "correct": true,
+        "predicted": "45 days",
+        "expected": "45",
+        "retrieved_ids": [
+          "DOC2-P02",
+          "DOC3-P04",
+          "DOC1-P04"
+        ],
+        "retrieval_ms": 461.81,
+        "tokens_sent": 631,
+        "best_score": 0.7883,
+        "abstained_low_score": false
+      },
+      {
+        "id": "Q05",
+        "correct": true,
+        "predicted": "$199 / 500 RPS",
+        "expected": "$199 / 500 RPS",
+        "retrieved_ids": [
+          "DOC2-P02",
+          "DOC2-P01",
+          "DOC2-P03"
+        ],
+        "retrieval_ms": 435.09,
+        "tokens_sent": 678,
+        "best_score": 0.8304,
+        "abstained_low_score": false
+      },
+      {
+        "id": "Q06",
+        "correct": true,
+        "predicted": "413 Payload Too Large",
+        "expected": "413",
+        "retrieved_ids": [
+          "DOC2-P04",
+          "DOC3-P01",
+          "DOC1-P01"
+        ],
+        "retrieval_ms": 440.39,
+        "tokens_sent": 627,
+        "best_score": 0.7899,
+        "abstained_low_score": false
+      },
+      {
+        "id": "Q07",
+        "correct": true,
+        "predicted": "nc_live_",
+        "expected": "nc_live_",
+        "retrieved_ids": [
+          "DOC3-P02",
+          "DOC3-P03",
+          "DOC3-P01"
+        ],
+        "retrieval_ms": 437.71,
+        "tokens_sent": 641,
+        "best_score": 0.7975,
+        "abstained_low_score": false
+      },
+      {
+        "id": "Q08",
+        "correct": true,
+        "predicted": "Every 90 days",
+        "expected": "90",
+        "retrieved_ids": [
+          "DOC3-P01",
+          "DOC3-P04",
+          "DOC3-P02"
+        ],
+        "retrieval_ms": 429.93,
+        "tokens_sent": 612,
+        "best_score": 0.712,
+        "abstained_low_score": false
+      },
+      {
+        "id": "Q09",
+        "correct": true,
+        "predicted": "15 minutes",
+        "expected": "15 minutes",
+        "retrieved_ids": [
+          "DOC4-P02",
+          "DOC4-P03",
+          "DOC4-P01"
+        ],
+        "retrieval_ms": 427.66,
+        "tokens_sent": 667,
+        "best_score": 0.8566,
+        "abstained_low_score": false
+      },
+      {
+        "id": "Q10",
+        "correct": true,
+        "predicted": "25% credit",
+        "expected": "25%",
+        "retrieved_ids": [
+          "DOC4-P03",
+          "DOC4-P01",
+          "DOC2-P03"
+        ],
+        "retrieval_ms": 562.85,
+        "tokens_sent": 630,
+        "best_score": 0.8682,
+        "abstained_low_score": false
+      },
+      {
+        "id": "Q11",
+        "correct": true,
+        "predicted": "72 hours",
+        "expected": "72 hours",
+        "retrieved_ids": [
+          "DOC4-P04",
+          "DOC4-P02",
+          "DOC4-P03"
+        ],
+        "retrieval_ms": 627.6,
+        "tokens_sent": 662,
+        "best_score": 0.8042,
+        "abstained_low_score": false
+      },
+      {
+        "id": "Q12",
+        "correct": true,
+        "predicted": "Retry-After",
+        "expected": "Retry-After",
+        "retrieved_ids": [
+          "DOC2-P05",
+          "DOC2-P04",
+          "DOC2-P01"
+        ],
+        "retrieval_ms": 512.68,
+        "tokens_sent": 620,
+        "best_score": 0.8087,
+        "abstained_low_score": false
+      },
+      {
+        "id": "Q13",
+        "correct": true,
+        "predicted": "us-east-1",
+        "expected": "us-east-1",
+        "retrieved_ids": [
+          "DOC3-P03",
+          "DOC1-P02",
+          "DOC2-P03"
+        ],
+        "retrieval_ms": 494.25,
+        "tokens_sent": 652,
+        "best_score": 0.7883,
+        "abstained_low_score": false
+      },
+      {
+        "id": "Q14",
+        "correct": true,
+        "predicted": null,
+        "expected": null,
+        "retrieved_ids": [
+          "DOC1-P01",
+          "DOC4-P01",
+          "DOC3-P03"
+        ],
+        "retrieval_ms": 497.31,
+        "tokens_sent": 612,
+        "best_score": 0.7288,
+        "abstained_low_score": false
+      },
+      {
+        "id": "Q15",
+        "correct": true,
+        "predicted": null,
+        "expected": null,
+        "retrieved_ids": [
+          "DOC1-P01",
+          "DOC4-P01",
+          "DOC3-P03"
+        ],
+        "retrieval_ms": 469.93,
+        "tokens_sent": 0,
+        "best_score": 0.6943,
+        "abstained_low_score": false
+      },
+      {
+        "id": "Q16",
+        "correct": true,
+        "predicted": null,
+        "expected": null,
+        "retrieved_ids": [
+          "DOC3-P01",
+          "DOC3-P02",
+          "DOC4-P04"
+        ],
+        "retrieval_ms": 449.25,
+        "tokens_sent": 0,
+        "best_score": 0.4447,
+        "abstained_low_score": true
+      }
+    ],
+    "bm25": [
+      {
+        "id": "Q01",
+        "correct": true,
+        "predicted": "PulseEngine",
+        "expected": "PulseEngine",
+        "retrieved_ids": [
+          "DOC1-P01",
+          "DOC1-P02",
+          "DOC4-P01"
+        ],
+        "retrieval_ms": 0.58,
+        "tokens_sent": 642,
+        "best_score": 9.7642,
+        "abstained_low_score": false
+      },
+      {
+        "id": "Q02",
+        "correct": false,
+        "predicted": null,
+        "expected": "45",
+        "retrieved_ids": [
+          "DOC1-P01",
+          "DOC2-P04",
+          "DOC3-P01"
+        ],
+        "retrieval_ms": 0.37,
+        "tokens_sent": 0,
+        "best_score": 8.8054,
+        "abstained_low_score": false
+      },
+      {
+        "id": "Q03",
+        "correct": true,
+        "predicted": "Enterprise",
+        "expected": "Enterprise",
+        "retrieved_ids": [
+          "DOC1-P02",
+          "DOC1-P01",
+          "DOC4-P01"
+        ],
+        "retrieval_ms": 0.5,
+        "tokens_sent": 638,
+        "best_score": 9.3276,
+        "abstained_low_score": false
+      },
+      {
+        "id": "Q04",
+        "correct": true,
+        "predicted": "45 days",
+        "expected": "45",
+        "retrieved_ids": [
+          "DOC1-P04",
+          "DOC3-P04",
+          "DOC2-P03"
+        ],
+        "retrieval_ms": 0.46,
+        "tokens_sent": 603,
+        "best_score": 8.338,
+        "abstained_low_score": false
+      },
+      {
+        "id": "Q05",
+        "correct": true,
+        "predicted": "$199 / 500 RPS",
+        "expected": "$199 / 500 RPS",
+        "retrieved_ids": [
+          "DOC2-P02",
+          "DOC2-P01",
+          "DOC2-P03"
+        ],
+        "retrieval_ms": 0.33,
+        "tokens_sent": 678,
+        "best_score": 19.1475,
+        "abstained_low_score": false
+      },
+      {
+        "id": "Q06",
+        "correct": true,
+        "predicted": "413 Payload Too Large",
+        "expected": "413",
+        "retrieved_ids": [
+          "DOC2-P04",
+          "DOC2-P05",
+          "DOC2-P01"
+        ],
+        "retrieval_ms": 0.26,
+        "tokens_sent": 616,
+        "best_score": 17.4632,
+        "abstained_low_score": false
+      },
+      {
+        "id": "Q07",
+        "correct": true,
+        "predicted": "nc_live_",
+        "expected": "nc_live_",
+        "retrieved_ids": [
+          "DOC3-P02",
+          "DOC1-P01",
+          "DOC2-P05"
+        ],
+        "retrieval_ms": 0.25,
+        "tokens_sent": 622,
+        "best_score": 13.8701,
+        "abstained_low_score": false
+      },
+      {
+        "id": "Q08",
+        "correct": true,
+        "predicted": "Every 90 days",
+        "expected": "90",
+        "retrieved_ids": [
+          "DOC3-P01",
+          "DOC3-P03",
+          "DOC3-P02"
+        ],
+        "retrieval_ms": 0.4,
+        "tokens_sent": 623,
+        "best_score": 12.3593,
+        "abstained_low_score": false
+      },
+      {
+        "id": "Q09",
+        "correct": true,
+        "predicted": "15 minutes",
+        "expected": "15 minutes",
+        "retrieved_ids": [
+          "DOC4-P02",
+          "DOC3-P01",
+          "DOC4-P04"
+        ],
+        "retrieval_ms": 0.28,
+        "tokens_sent": 652,
+        "best_score": 26.5427,
+        "abstained_low_score": false
+      },
+      {
+        "id": "Q10",
+        "correct": true,
+        "predicted": "25%",
+        "expected": "25%",
+        "retrieved_ids": [
+          "DOC4-P03",
+          "DOC4-P01",
+          "DOC3-P02"
+        ],
+        "retrieval_ms": 0.28,
+        "tokens_sent": 636,
+        "best_score": 23.6704,
+        "abstained_low_score": false
+      },
+      {
+        "id": "Q11",
+        "correct": true,
+        "predicted": "72 hours",
+        "expected": "72 hours",
+        "retrieved_ids": [
+          "DOC4-P04",
+          "DOC4-P02",
+          "DOC2-P05"
+        ],
+        "retrieval_ms": 0.28,
+        "tokens_sent": 630,
+        "best_score": 25.6502,
+        "abstained_low_score": false
+      },
+      {
+        "id": "Q12",
+        "correct": true,
+        "predicted": "Retry-After",
+        "expected": "Retry-After",
+        "retrieved_ids": [
+          "DOC2-P05",
+          "DOC2-P01",
+          "DOC3-P01"
+        ],
+        "retrieval_ms": 0.29,
+        "tokens_sent": 634,
+        "best_score": 13.2546,
+        "abstained_low_score": false
+      },
+      {
+        "id": "Q13",
+        "correct": true,
+        "predicted": "us-east-1",
+        "expected": "us-east-1",
+        "retrieved_ids": [
+          "DOC3-P03",
+          "DOC1-P02",
+          "DOC1-P01"
+        ],
+        "retrieval_ms": 0.25,
+        "tokens_sent": 664,
+        "best_score": 12.5934,
+        "abstained_low_score": false
+      },
+      {
+        "id": "Q14",
+        "correct": true,
+        "predicted": null,
+        "expected": null,
+        "retrieved_ids": [
+          "DOC4-P01",
+          "DOC1-P02",
+          "DOC4-P03"
+        ],
+        "retrieval_ms": 0.19,
+        "tokens_sent": 650,
+        "best_score": 2.2795,
+        "abstained_low_score": false
+      },
+      {
+        "id": "Q15",
+        "correct": true,
+        "predicted": null,
+        "expected": null,
+        "retrieved_ids": [
+          "DOC4-P01",
+          "DOC1-P04",
+          "DOC1-P02"
+        ],
+        "retrieval_ms": 0.41,
+        "tokens_sent": 645,
+        "best_score": 2.3283,
+        "abstained_low_score": false
+      },
+      {
+        "id": "Q16",
+        "correct": true,
+        "predicted": null,
+        "expected": null,
+        "retrieved_ids": [
+          "DOC3-P01",
+          "DOC4-P03",
+          "DOC3-P02"
+        ],
+        "retrieval_ms": 0.2,
+        "tokens_sent": 640,
+        "best_score": 2.2815,
+        "abstained_low_score": false
+      }
+    ],
+    "hybrid": [
+      {
+        "id": "Q01",
+        "correct": false,
+        "predicted": null,
+        "expected": "PulseEngine",
+        "retrieved_ids": [
+          "DOC1-P01",
+          "DOC1-P02",
+          "DOC3-P01"
+        ],
+        "retrieval_ms": 593.02,
+        "tokens_sent": 0,
+        "best_score": 0.8136,
+        "abstained_low_score": false
+      },
+      {
+        "id": "Q02",
+        "correct": true,
+        "predicted": "under 45 milliseconds",
+        "expected": "45",
+        "retrieved_ids": [
+          "DOC1-P01",
+          "DOC2-P04",
+          "DOC4-P02"
+        ],
+        "retrieval_ms": 464.96,
+        "tokens_sent": 632,
+        "best_score": 0.685,
+        "abstained_low_score": false
+      },
+      {
+        "id": "Q03",
+        "correct": false,
+        "predicted": null,
+        "expected": "Enterprise",
+        "retrieved_ids": [
+          "DOC1-P02",
+          "DOC2-P03",
+          "DOC4-P01"
+        ],
+        "retrieval_ms": 416.11,
+        "tokens_sent": 0,
+        "best_score": 0.777,
+        "abstained_low_score": false
+      },
+      {
+        "id": "Q04",
+        "correct": false,
+        "predicted": null,
+        "expected": "45",
+        "retrieved_ids": [
+          "DOC1-P04",
+          "DOC3-P04",
+          "DOC2-P03"
+        ],
+        "retrieval_ms": 422.98,
+        "tokens_sent": 0,
+        "best_score": 0.787,
+        "abstained_low_score": false
+      },
+      {
+        "id": "Q05",
+        "correct": false,
+        "predicted": null,
+        "expected": "$199 / 500 RPS",
+        "retrieved_ids": [
+          "DOC2-P02",
+          "DOC2-P01",
+          "DOC2-P03"
+        ],
+        "retrieval_ms": 394.17,
+        "tokens_sent": 0,
+        "best_score": 0.8304,
+        "abstained_low_score": false
+      },
+      {
+        "id": "Q06",
+        "correct": true,
+        "predicted": "413 Payload Too Large",
+        "expected": "413",
+        "retrieved_ids": [
+          "DOC2-P04",
+          "DOC1-P04",
+          "DOC4-P04"
+        ],
+        "retrieval_ms": 429.65,
+        "tokens_sent": 610,
+        "best_score": 0.7899,
+        "abstained_low_score": false
+      },
+      {
+        "id": "Q07",
+        "correct": true,
+        "predicted": "nc_live_",
+        "expected": "nc_live_",
+        "retrieved_ids": [
+          "DOC3-P02",
+          "DOC3-P01",
+          "DOC1-P03"
+        ],
+        "retrieval_ms": 496.67,
+        "tokens_sent": 641,
+        "best_score": 0.798,
+        "abstained_low_score": false
+      },
+      {
+        "id": "Q08",
+        "correct": true,
+        "predicted": "every 90 days",
+        "expected": "90",
+        "retrieved_ids": [
+          "DOC3-P01",
+          "DOC3-P03",
+          "DOC3-P02"
+        ],
+        "retrieval_ms": 405.56,
+        "tokens_sent": 623,
+        "best_score": 0.712,
+        "abstained_low_score": false
+      },
+      {
+        "id": "Q09",
+        "correct": true,
+        "predicted": "15 minutes",
+        "expected": "15 minutes",
+        "retrieved_ids": [
+          "DOC4-P02",
+          "DOC3-P01",
+          "DOC2-P01"
+        ],
+        "retrieval_ms": 461.39,
+        "tokens_sent": 672,
+        "best_score": 0.8564,
+        "abstained_low_score": false
+      },
+      {
+        "id": "Q10",
+        "correct": true,
+        "predicted": "25%",
+        "expected": "25%",
+        "retrieved_ids": [
+          "DOC4-P03",
+          "DOC4-P01",
+          "DOC2-P03"
+        ],
+        "retrieval_ms": 500.78,
+        "tokens_sent": 630,
+        "best_score": 0.8686,
+        "abstained_low_score": false
+      },
+      {
+        "id": "Q11",
+        "correct": true,
+        "predicted": "72 hours",
+        "expected": "72 hours",
+        "retrieved_ids": [
+          "DOC4-P04",
+          "DOC4-P02",
+          "DOC2-P05"
+        ],
+        "retrieval_ms": 416.32,
+        "tokens_sent": 630,
+        "best_score": 0.8042,
+        "abstained_low_score": false
+      },
+      {
+        "id": "Q12",
+        "correct": true,
+        "predicted": "Retry-After",
+        "expected": "Retry-After",
+        "retrieved_ids": [
+          "DOC2-P05",
+          "DOC2-P01",
+          "DOC2-P04"
+        ],
+        "retrieval_ms": 400.97,
+        "tokens_sent": 620,
+        "best_score": 0.8087,
+        "abstained_low_score": false
+      },
+      {
+        "id": "Q13",
+        "correct": true,
+        "predicted": "us-east-1",
+        "expected": "us-east-1",
+        "retrieved_ids": [
+          "DOC3-P03",
+          "DOC1-P02",
+          "DOC4-P03"
+        ],
+        "retrieval_ms": 456.87,
+        "tokens_sent": 683,
+        "best_score": 0.7883,
+        "abstained_low_score": false
+      },
+      {
+        "id": "Q14",
+        "correct": true,
+        "predicted": null,
+        "expected": null,
+        "retrieved_ids": [
+          "DOC4-P01",
+          "DOC3-P01",
+          "DOC1-P01"
+        ],
+        "retrieval_ms": 419.58,
+        "tokens_sent": 618,
+        "best_score": 0.7284,
+        "abstained_low_score": false
+      },
+      {
+        "id": "Q15",
+        "correct": true,
+        "predicted": null,
+        "expected": null,
+        "retrieved_ids": [
+          "DOC4-P01",
+          "DOC1-P02",
+          "DOC4-P04"
+        ],
+        "retrieval_ms": 408.15,
+        "tokens_sent": 632,
+        "best_score": 0.6945,
+        "abstained_low_score": false
+      },
+      {
+        "id": "Q16",
+        "correct": true,
+        "predicted": null,
+        "expected": null,
+        "retrieved_ids": [
+          "DOC3-P01",
+          "DOC3-P02",
+          "DOC4-P03"
+        ],
+        "retrieval_ms": 576.26,
+        "tokens_sent": 0,
+        "best_score": 0.4447,
+        "abstained_low_score": true
+      }
+    ]
+  }
+}

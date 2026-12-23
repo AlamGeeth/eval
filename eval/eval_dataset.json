@@ -1,0 +1,155 @@
+[
+  {
+    "id": "Q01",
+    "type": "mcq",
+    "question": "What is the name of NovaCloud's primary compute engine?",
+    "options": ["StreamCore", "PulseEngine", "EventGrid", "CloudSpark"],
+    "expected_answer": "PulseEngine",
+    "expected_citations": ["DOC1-P01"],
+    "should_abstain": false
+  },
+  {
+    "id": "Q02",
+    "type": "text",
+    "question": "What is the maximum cold start latency in milliseconds for PulseEngine handlers?",
+    "options": [],
+    "expected_answer": "45",
+    "expected_citations": ["DOC1-P01"],
+    "should_abstain": false
+  },
+  {
+    "id": "Q03",
+    "type": "mcq",
+    "question": "Which plan is required for multi-region active-active replication?",
+    "options": ["Starter", "Growth", "Enterprise", "Developer"],
+    "expected_answer": "Enterprise",
+    "expected_citations": ["DOC1-P02"],
+    "should_abstain": false
+  },
+  {
+    "id": "Q04",
+    "type": "text",
+    "question": "How many days of event retention does the Growth plan include by default?",
+    "options": [],
+    "expected_answer": "45",
+    "expected_citations": ["DOC1-P04"],
+    "should_abstain": false
+  },
+  {
+    "id": "Q05",
+    "type": "mcq",
+    "question": "What is the monthly cost and RPS rate limit of the Growth plan?",
+    "options": ["$0 / 60 RPS", "$199 / 500 RPS", "$499 / 1000 RPS", "$2400 / 5000 RPS"],
+    "expected_answer": "$199 / 500 RPS",
+    "expected_citations": ["DOC2-P02"],
+    "should_abstain": false
+  },
+  {
+    "id": "Q06",
+    "type": "text",
+    "question": "What HTTP status code does NovaCloud return when a single event payload exceeds the size limit?",
+    "options": [],
+    "expected_answer": "413",
+    "expected_citations": ["DOC2-P04"],
+    "should_abstain": false
+  },
+  {
+    "id": "Q07",
+    "type": "mcq",
+    "question": "Which prefix is used for NovaCloud production API Bearer tokens?",
+    "options": ["nc_prod_", "nc_live_", "nova_key_", "nc_sec_"],
+    "expected_answer": "nc_live_",
+    "expected_citations": ["DOC3-P02"],
+    "should_abstain": false
+  },
+  {
+    "id": "Q08",
+    "type": "text",
+    "question": "How frequently are encryption keys rotated automatically for data at rest?",
+    "options": [],
+    "expected_answer": "90",
+    "expected_citations": ["DOC3-P01"],
+    "should_abstain": false
+  },
+  {
+    "id": "Q09",
+    "type": "mcq",
+    "question": "What is the initial response time target for a SEV-1 complete ingestion outage?",
+    "options": ["5 minutes", "15 minutes", "1 hour", "8 business hours"],
+    "expected_answer": "15 minutes",
+    "expected_citations": ["DOC4-P02"],
+    "should_abstain": false
+  },
+  {
+    "id": "Q10",
+    "type": "text",
+    "question": "What percentage monthly service credit does an Enterprise customer receive if uptime drops below 99.90%?",
+    "options": [],
+    "expected_answer": "25%",
+    "expected_citations": ["DOC4-P03"],
+    "should_abstain": false
+  },
+  {
+    "id": "Q11",
+    "type": "mcq",
+    "question": "How many hours in advance are scheduled maintenance windows announced?",
+    "options": ["24 hours", "48 hours", "72 hours", "168 hours"],
+    "expected_answer": "72 hours",
+    "expected_citations": ["DOC4-P04"],
+    "should_abstain": false
+  },
+  {
+    "id": "Q12",
+    "type": "text",
+    "question": "What header is included with HTTP 429 responses to tell clients how long to pause before trying again?",
+    "options": [],
+    "expected_answer": "Retry-After",
+    "expected_citations": ["DOC2-P05"],
+    "should_abstain": false
+  },
+  {
+    "id": "Q13",
+    "type": "mcq",
+    "question": "Which region supports HIPAA BAAs with CMEK on Enterprise plans?",
+    "options": ["ap-south-1", "eu-central-1", "us-east-1", "us-west-2"],
+    "expected_answer": "us-east-1",
+    "expected_citations": ["DOC3-P03"],
+    "should_abstain": false
+  },
+  {
+    "id": "Q14",
+    "type": "text",
+    "question": "Who is the current Chief Executive Officer of NovaCloud?",
+    "options": [],
+    "expected_answer": "Ananya Rao",
+    "expected_citations": ["DOC1-P05"],
+    "should_abstain": false
+  },
+  {
+    "id": "Q14b",
+    "type": "text",
+    "question": "What is NovaCloud's parental leave policy for employees?",
+    "options": [],
+    "expected_answer": null,
+    "expected_citations": [],
+    "should_abstain": true
+  },
+  {
+    "id": "Q15",
+    "type": "mcq",
+    "question": "What is NovaCloud's stock ticker symbol on the NASDAQ exchange?",
+    "options": ["NVCL", "NCLD", "PLSE", "CLDV"],
+    "expected_answer": null,
+    "expected_citations": [],
+    "should_abstain": true
+  },
+  {
+    "id": "Q16",
+    "type": "text",
+    "question": "What is the recipe for traditional Belgian chocolate waffles?",
+    "options": [],
+    "expected_answer": null,
+    "expected_citations": [],
+    "should_abstain": true
+  }
+]
